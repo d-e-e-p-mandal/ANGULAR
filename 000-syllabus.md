@@ -1,17 +1,9 @@
-# Angular --- 100% Complete Full Syllabus
-
-
+# Angular
 ```
 ANGULAR
 │
-├── 🎯 GOAL
-│   └── Master Angular from beginner to professional level
-│       including modern standalone APIs, Signals, RxJS, forms, routing, HTTP,
-│       security, testing, SSR, performance, enterprise architecture,
-│       deployment, and real-world projects.
-│
 ├── 🟦 GROUP 01 — INTRODUCTION TO ANGULAR
-│   ├── 🔹 1.1 What is Angular
+│   ├── 🟢 1.1 What is Angular
 │   │   ├── Definition
 │   │   ├── History
 │   │   ├── AngularJS vs Angular
@@ -23,7 +15,7 @@ ANGULAR
 │   │   ├── Angular architecture overview
 │   │   ├── Client-side application development
 │   │   └── Single Page Applications (SPA)
-│   ├── 🔹 1.2 Why Angular
+│   ├── 🟢 1.2 Why Angular
 │   │   ├── SPA development
 │   │   ├── Enterprise applications
 │   │   ├── TypeScript support
@@ -36,7 +28,7 @@ ANGULAR
 │   │   ├── Maintainability
 │   │   ├── Scalability
 │   │   └── Testing support
-│   └── 🔹 1.3 Angular Ecosystem
+│   └── 🟢 1.3 Angular Ecosystem
 │   │   ├── Angular CLI
 │   │   ├── Angular DevTools
 │   │   ├── Angular Material
@@ -49,26 +41,26 @@ ANGULAR
 │   │   └── Angular testing tools
 │
 ├── 🟦 GROUP 02 — ENVIRONMENT SETUP
-│   ├── 🔹 2.1 Node.js
+│   ├── 🟢 2.1 Node.js
 │   │   ├── Node.js
 │   │   ├── npm
 │   │   ├── npx
 │   │   ├── Node version management
 │   │   └── Package management
-│   ├── 🔹 2.2 Angular CLI
+│   ├── 🟢 2.2 Angular CLI
 │   │   ├── Installation
 │   │   ├── Updating CLI
 │   │   ├── Uninstalling CLI
 │   │   ├── Global vs local CLI
 │   │   └── Checking Angular version
-│   ├── 🔹 2.3 IDE Setup
+│   ├── 🟢 2.3 IDE Setup
 │   │   ├── VS Code
 │   │   ├── Angular Language Service
 │   │   ├── Recommended extensions
 │   │   ├── Debugging setup
 │   │   ├── Formatting
 │   │   └── ESLint
-│   └── 🔹 2.4 Project Creation
+│   └── 🟢 2.4 Project Creation
 │   │   ├── `ng new`
 │   │   ├── Project options
 │   │   ├── Standalone vs NgModule-based projects
@@ -77,7 +69,7 @@ ANGULAR
 │   │   └── Workspace structure
 │
 ├── 🟦 GROUP 03 — ANGULAR CLI
-│   ├── 🔹 3.1 Core CLI Commands
+│   ├── 🟢 3.1 Core CLI Commands
 │   │   ├── `ng new`
 │   │   ├── `ng serve`
 │   │   ├── `ng generate`
@@ -90,7 +82,7 @@ ANGULAR
 │   │   ├── `ng version`
 │   │   ├── `ng cache`
 │   │   └── `ng config`
-│   ├── 🔹 3.2 Generate Commands
+│   ├── 🟢 3.2 Generate Commands
 │   │   ├── Component
 │   │   ├── Service
 │   │   ├── Pipe
@@ -104,7 +96,7 @@ ANGULAR
 │   │   ├── Resolver
 │   │   ├── Application
 │   │   └── Library
-│   └── 🔹 3.3 CLI Configuration
+│   └── 🟢 3.3 CLI Configuration
 │   │   ├── Workspace configuration
 │   │   ├── Build configurations
 │   │   ├── Development configuration
@@ -115,7 +107,7 @@ ANGULAR
 │   │   └── Style configuration
 │
 ├── 🟦 GROUP 04 — ANGULAR PROJECT STRUCTURE
-│   ├── 🔹 4.1 Core Files
+│   ├── 🟢 4.1 Core Files
 │   │   ├── `angular.json`
 │   │   ├── `package.json`
 │   │   ├── `package-lock.json`
@@ -128,7 +120,7 @@ ANGULAR
 │   │   ├── `polyfills`
 │   │   ├── Assets
 │   │   └── Environments
-│   ├── 🔹 4.2 Application Structure
+│   ├── 🟢 4.2 Application Structure
 │   │   ├── `src`
 │   │   ├── Application bootstrap
 │   │   ├── Components
@@ -137,7 +129,7 @@ ANGULAR
 │   │   ├── Shared code
 │   │   ├── Public/static assets
 │   │   └── Configuration files
-│   └── 🔹 4.3 Build Output
+│   └── 🟢 4.3 Build Output
 │   │   ├── Development output
 │   │   ├── Production output
 │   │   ├── Bundles
@@ -145,7 +137,7 @@ ANGULAR
 │   │   └── Static assets
 │
 ├── 🟦 GROUP 05 — TYPESCRIPT FOR ANGULAR
-│   ├── 🔹 5.1 Basics
+│   ├── 🟢 5.1 Basics
 │   │   ├── Variables
 │   │   ├── `let`, `const`, `var`
 │   │   ├── Data types
@@ -158,7 +150,7 @@ ANGULAR
 │   │   ├── Arrays
 │   │   ├── Tuples
 │   │   └── Enums
-│   ├── 🔹 5.2 Object-Oriented TypeScript
+│   ├── 🟢 5.2 Object-Oriented TypeScript
 │   │   ├── Interfaces
 │   │   ├── Classes
 │   │   ├── Constructors
@@ -169,7 +161,7 @@ ANGULAR
 │   │   ├── Access modifiers
 │   │   ├── Static members
 │   │   └── Getters and setters
-│   └── 🔹 5.3 Advanced TypeScript
+│   └── 🟢 5.3 Advanced TypeScript
 │   │   ├── Generics
 │   │   ├── Decorators
 │   │   ├── Modules
@@ -208,7 +200,7 @@ ANGULAR
 │   └── Application lifecycle
 │
 ├── 🟦 GROUP 07 — COMPONENTS
-│   ├── 🔹 7.1 Component Basics
+│   ├── 🟢 7.1 Component Basics
 │   │   ├── Creating components
 │   │   ├── Component decorator
 │   │   ├── Component metadata
@@ -220,7 +212,7 @@ ANGULAR
 │   │   ├── Inline styles
 │   │   ├── External styles
 │   │   └── Component encapsulation
-│   ├── 🔹 7.2 Lifecycle
+│   ├── 🟢 7.2 Lifecycle
 │   │   ├── `constructor`
 │   │   ├── `ngOnChanges`
 │   │   ├── `ngOnInit`
@@ -231,7 +223,7 @@ ANGULAR
 │   │   ├── `ngAfterViewChecked`
 │   │   ├── `ngOnDestroy`
 │   │   └── Lifecycle execution order
-│   └── 🔹 7.3 Component Communication
+│   └── 🟢 7.3 Component Communication
 │   │   ├── `@Input`
 │   │   ├── `@Output`
 │   │   ├── `EventEmitter`
@@ -266,7 +258,7 @@ ANGULAR
 │   └── Template type checking
 │
 ├── 🟦 GROUP 09 — DIRECTIVES
-│   ├── 🔹 9.1 Structural and Control Flow
+│   ├── 🟢 9.1 Structural and Control Flow
 │   │   ├── `\*ngIf`
 │   │   ├── `\*ngFor`
 │   │   ├── `\*ngSwitch`
@@ -278,11 +270,11 @@ ANGULAR
 │   │   ├── `@case`
 │   │   ├── `@default`
 │   │   └── Track expressions
-│   ├── 🔹 9.2 Attribute Directives
+│   ├── 🟢 9.2 Attribute Directives
 │   │   ├── `ngClass`
 │   │   ├── `ngStyle`
 │   │   └── Built-in attribute directives
-│   └── 🔹 9.3 Custom Directives
+│   └── 🟢 9.3 Custom Directives
 │   │   ├── Creating directives
 │   │   ├── `HostListener`
 │   │   ├── `HostBinding`
@@ -293,7 +285,7 @@ ANGULAR
 │   │   └── Directive composition
 │
 ├── 🟦 GROUP 10 — PIPES
-│   ├── 🔹 10.1 Built-in Pipes
+│   ├── 🟢 10.1 Built-in Pipes
 │   │   ├── DatePipe
 │   │   ├── CurrencyPipe
 │   │   ├── DecimalPipe
@@ -307,7 +299,7 @@ ANGULAR
 │   │   ├── KeyValuePipe
 │   │   ├── I18nSelectPipe
 │   │   └── I18nPluralPipe
-│   └── 🔹 10.2 Custom Pipes
+│   └── 🟢 10.2 Custom Pipes
 │   │   ├── Creating custom pipes
 │   │   ├── Pipe decorator
 │   │   ├── Pipe transform
@@ -333,27 +325,27 @@ ANGULAR
 │   └── Binding best practices
 │
 ├── 🟦 GROUP 12 — SIGNALS
-│   ├── 🔹 12.1 Signal Fundamentals
+│   ├── 🟢 12.1 Signal Fundamentals
 │   │   ├── Writable signals
 │   │   ├── Reading signals
 │   │   ├── Updating signals
 │   │   ├── Setting signals
 │   │   ├── Signal equality
 │   │   └── Signal dependencies
-│   ├── 🔹 12.2 Computed Signals
+│   ├── 🟢 12.2 Computed Signals
 │   │   ├── `computed`
 │   │   ├── Derived state
 │   │   ├── Lazy evaluation
 │   │   ├── Memoization
 │   │   └── Dependency tracking
-│   ├── 🔹 12.3 Effects
+│   ├── 🟢 12.3 Effects
 │   │   ├── `effect`
 │   │   ├── Effect lifecycle
 │   │   ├── Effect cleanup
 │   │   ├── Side effects
 │   │   ├── Effect best practices
 │   │   └── Avoiding unnecessary effects
-│   ├── 🔹 12.4 Signal APIs
+│   ├── 🟢 12.4 Signal APIs
 │   │   ├── Signal inputs
 │   │   ├── Model inputs
 │   │   ├── Signal outputs
@@ -361,7 +353,7 @@ ANGULAR
 │   │   ├── Signal-based queries
 │   │   ├── `toSignal`
 │   │   └── `toObservable`
-│   └── 🔹 12.5 Signal State Management
+│   └── 🟢 12.5 Signal State Management
 │   │   ├── Local component state
 │   │   ├── Service state
 │   │   ├── Signals store patterns
@@ -408,7 +400,7 @@ ANGULAR
 │   └── Service dependency management
 │
 ├── 🟦 GROUP 15 — ROUTING
-│   ├── 🔹 15.1 Fundamentals
+│   ├── 🟢 15.1 Fundamentals
 │   │   ├── Router
 │   │   ├── Route configuration
 │   │   ├── `RouterLink`
@@ -417,7 +409,7 @@ ANGULAR
 │   │   ├── Navigation
 │   │   ├── Programmatic navigation
 │   │   └── Navigation events
-│   ├── 🔹 15.2 Route Features
+│   ├── 🟢 15.2 Route Features
 │   │   ├── Lazy loading
 │   │   ├── Nested routes
 │   │   ├── Child routes
@@ -430,7 +422,7 @@ ANGULAR
 │   │   ├── Route titles
 │   │   ├── Route data
 │   │   └── Named outlets
-│   └── 🔹 15.3 Advanced Routing
+│   └── 🟢 15.3 Advanced Routing
 │   │   ├── Standalone routing
 │   │   ├── `loadComponent`
 │   │   ├── `loadChildren`
@@ -459,7 +451,7 @@ ANGULAR
 │   └── Guard best practices
 │
 ├── 🟦 GROUP 17 — FORMS
-│   ├── 🔹 17.1 Template-Driven Forms
+│   ├── 🟢 17.1 Template-Driven Forms
 │   │   ├── `FormsModule`
 │   │   ├── `ngModel`
 │   │   ├── `ngForm`
@@ -469,7 +461,7 @@ ANGULAR
 │   │   ├── Submission
 │   │   ├── Form state
 │   │   └── Form status
-│   ├── 🔹 17.2 Reactive Forms
+│   ├── 🟢 17.2 Reactive Forms
 │   │   ├── `FormControl`
 │   │   ├── `FormGroup`
 │   │   ├── `FormArray`
@@ -481,7 +473,7 @@ ANGULAR
 │   │   ├── Form status
 │   │   ├── Value changes
 │   │   └── Status changes
-│   └── 🔹 17.3 Advanced Forms
+│   └── 🟢 17.3 Advanced Forms
 │   │   ├── Dynamic forms
 │   │   ├── Nested forms
 │   │   ├── Form arrays
@@ -495,7 +487,7 @@ ANGULAR
 │   │   └── Form error handling
 │
 ├── 🟦 GROUP 18 — HTTP CLIENT
-│   ├── 🔹 18.1 HttpClient Fundamentals
+│   ├── 🟢 18.1 HttpClient Fundamentals
 │   │   ├── `HttpClient`
 │   │   ├── `provideHttpClient`
 │   │   ├── GET
@@ -506,7 +498,7 @@ ANGULAR
 │   │   ├── Request bodies
 │   │   ├── Response types
 │   │   └── JSON APIs
-│   ├── 🔹 18.2 Request Configuration
+│   ├── 🟢 18.2 Request Configuration
 │   │   ├── Headers
 │   │   ├── Params
 │   │   ├── Query parameters
@@ -514,7 +506,7 @@ ANGULAR
 │   │   ├── HttpContext
 │   │   ├── Request options
 │   │   └── Typed responses
-│   ├── 🔹 18.3 File Operations
+│   ├── 🟢 18.3 File Operations
 │   │   ├── File upload
 │   │   ├── Multipart requests
 │   │   ├── File download
@@ -523,7 +515,7 @@ ANGULAR
 │   │   ├── Upload progress
 │   │   ├── Download progress
 │   │   └── Cancellation
-│   └── 🔹 18.4 HTTP Features
+│   └── 🟢 18.4 HTTP Features
 │   │   ├── Interceptors
 │   │   ├── Error handling
 │   │   ├── Retry
@@ -533,7 +525,7 @@ ANGULAR
 │   │   └── API service architecture
 │
 ├── 🟦 GROUP 19 — RXJS
-│   ├── 🔹 19.1 Core Concepts
+│   ├── 🟢 19.1 Core Concepts
 │   │   ├── Observable
 │   │   ├── Observer
 │   │   ├── Subscription
@@ -544,13 +536,13 @@ ANGULAR
 │   │   ├── Multicast
 │   │   ├── Creation functions
 │   │   └── Subscription lifecycle
-│   ├── 🔹 19.2 Subjects
+│   ├── 🟢 19.2 Subjects
 │   │   ├── Subject
 │   │   ├── BehaviorSubject
 │   │   ├── ReplaySubject
 │   │   ├── AsyncSubject
 │   │   └── Subject use cases
-│   ├── 🔹 19.3 Operators
+│   ├── 🟢 19.3 Operators
 │   │   ├── `map`
 │   │   ├── `filter`
 │   │   ├── `tap`
@@ -574,7 +566,7 @@ ANGULAR
 │   │   ├── `finalize`
 │   │   ├── `share`
 │   │   └── `shareReplay`
-│   ├── 🔹 19.4 Combination Operators
+│   ├── 🟢 19.4 Combination Operators
 │   │   ├── `forkJoin`
 │   │   ├── `combineLatest`
 │   │   ├── `zip`
@@ -583,7 +575,7 @@ ANGULAR
 │   │   ├── `race`
 │   │   ├── `withLatestFrom`
 │   │   └── `combineLatestWith`
-│   └── 🔹 19.5 RxJS in Angular
+│   └── 🟢 19.5 RxJS in Angular
 │   │   ├── HTTP Observables
 │   │   ├── AsyncPipe
 │   │   ├── Observable-to-signal conversion
@@ -594,17 +586,17 @@ ANGULAR
 │   │   └── Reactive programming patterns
 │
 ├── 🟦 GROUP 20 — STATE MANAGEMENT
-│   ├── 🔹 20.1 Local State
+│   ├── 🟢 20.1 Local State
 │   │   ├── Component state
 │   │   ├── Signals
 │   │   ├── Reactive state
 │   │   └── Derived state
-│   ├── 🔹 20.2 Shared State
+│   ├── 🟢 20.2 Shared State
 │   │   ├── Service state
 │   │   ├── Signal stores
 │   │   ├── RxJS state
 │   │   └── Shared state patterns
-│   ├── 🔹 20.3 NgRx
+│   ├── 🟢 20.3 NgRx
 │   │   ├── Store
 │   │   ├── Actions
 │   │   ├── Reducers
@@ -617,7 +609,7 @@ ANGULAR
 │   │   ├── Runtime checks
 │   │   ├── Entity adapters
 │   │   └── State normalization
-│   └── 🔹 20.4 State Architecture
+│   └── 🟢 20.4 State Architecture
 │   │   ├── Local vs global state
 │   │   ├── Server state vs client state
 │   │   ├── Immutable state
@@ -679,14 +671,14 @@ ANGULAR
 │   └── Centralized error handling
 │
 ├── 🟦 GROUP 24 — ANGULAR MATERIAL
-│   ├── 🔹 24.1 Setup
+│   ├── 🟢 24.1 Setup
 │   │   ├── Installation
 │   │   ├── Themes
 │   │   ├── Typography
 │   │   ├── Icons
 │   │   ├── Theming
 │   │   └── Custom themes
-│   ├── 🔹 24.2 Components
+│   ├── 🟢 24.2 Components
 │   │   ├── Buttons
 │   │   ├── Cards
 │   │   ├── Tables
@@ -713,7 +705,7 @@ ANGULAR
 │   │   ├── Sidenav
 │   │   ├── Lists
 │   │   └── Tree
-│   └── 🔹 24.3 Material Architecture
+│   └── 🟢 24.3 Material Architecture
 │   │   ├── Responsive layouts
 │   │   ├── Accessibility
 │   │   ├── Theming
@@ -811,7 +803,7 @@ ANGULAR
 │   └── Core Web Vitals
 │
 ├── 🟦 GROUP 30 — TESTING
-│   ├── 🔹 30.1 Unit Testing
+│   ├── 🟢 30.1 Unit Testing
 │   │   ├── Jasmine
 │   │   ├── Karma
 │   │   ├── TestBed
@@ -820,7 +812,7 @@ ANGULAR
 │   │   ├── Mocks
 │   │   ├── Fixtures
 │   │   └── Setup and teardown
-│   ├── 🔹 30.2 Component Testing
+│   ├── 🟢 30.2 Component Testing
 │   │   ├── Component fixtures
 │   │   ├── DOM testing
 │   │   ├── Input testing
@@ -828,22 +820,22 @@ ANGULAR
 │   │   ├── User interaction
 │   │   ├── Change detection
 │   │   └── Async testing
-│   ├── 🔹 30.3 Service Testing
+│   ├── 🟢 30.3 Service Testing
 │   │   ├── Service injection
 │   │   ├── Mock dependencies
 │   │   ├── HTTP service testing
 │   │   └── Error scenarios
-│   ├── 🔹 30.4 Routing Testing
+│   ├── 🟢 30.4 Routing Testing
 │   │   ├── Router testing
 │   │   ├── Navigation testing
 │   │   ├── Guards
 │   │   └── Resolvers
-│   ├── 🔹 30.5 HTTP Testing
+│   ├── 🟢 30.5 HTTP Testing
 │   │   ├── `HttpTestingController`
 │   │   ├── Request matching
 │   │   ├── Response mocking
 │   │   └── Error responses
-│   └── 🔹 30.6 E2E Testing
+│   └── 🟢 30.6 E2E Testing
 │   │   ├── Cypress
 │   │   ├── Playwright
 │   │   ├── Browser automation
@@ -905,7 +897,7 @@ ANGULAR
 │   └── PWA testing
 │
 ├── 🟦 GROUP 34 — DEPLOYMENT
-│   ├── 🔹 34.1 Production
+│   ├── 🟢 34.1 Production
 │   │   ├── Production build
 │   │   ├── Environment configuration
 │   │   ├── Build optimization
@@ -913,7 +905,7 @@ ANGULAR
 │   │   ├── SPA fallback
 │   │   ├── Static assets
 │   │   └── Source maps
-│   ├── 🔹 34.2 Web Servers and Containers
+│   ├── 🟢 34.2 Web Servers and Containers
 │   │   ├── Nginx
 │   │   ├── Apache
 │   │   ├── Docker
@@ -921,7 +913,7 @@ ANGULAR
 │   │   ├── Reverse proxy
 │   │   ├── HTTPS
 │   │   └── Environment configuration
-│   ├── 🔹 34.3 Cloud Deployment
+│   ├── 🟢 34.3 Cloud Deployment
 │   │   ├── Firebase
 │   │   ├── Netlify
 │   │   ├── Vercel
@@ -929,7 +921,7 @@ ANGULAR
 │   │   ├── AWS
 │   │   ├── Static hosting
 │   │   └── SSR hosting
-│   └── 🔹 34.4 CI/CD
+│   └── 🟢 34.4 CI/CD
 │   │   ├── GitHub Actions
 │   │   ├── Build pipelines
 │   │   ├── Automated testing
@@ -939,7 +931,7 @@ ANGULAR
 │   │   └── Rollbacks
 │
 ├── 🟦 GROUP 35 — ENTERPRISE ANGULAR ARCHITECTURE
-│   ├── 🔹 35.1 Project Organization
+│   ├── 🟢 35.1 Project Organization
 │   │   ├── Folder structure
 │   │   ├── Feature-based architecture
 │   │   ├── Shared code
@@ -947,7 +939,7 @@ ANGULAR
 │   │   ├── UI components
 │   │   ├── Domain organization
 │   │   └── API/data-access layer
-│   ├── 🔹 35.2 Architecture Principles
+│   ├── 🟢 35.2 Architecture Principles
 │   │   ├── Clean Architecture
 │   │   ├── SOLID principles
 │   │   ├── Separation of concerns
@@ -955,7 +947,7 @@ ANGULAR
 │   │   ├── Reusability
 │   │   ├── Maintainability
 │   │   └── Scalability
-│   └── 🔹 35.3 Enterprise Patterns
+│   └── 🟢 35.3 Enterprise Patterns
 │   │   ├── Facade pattern
 │   │   ├── Repository-style data access
 │   │   ├── Adapter pattern
@@ -990,13 +982,13 @@ ANGULAR
 │   └── Application lifecycle
 │
 ├── 🟦 GROUP 37 — DEBUGGING AND PROFILING
-│   ├── 🔹 37.1 Angular DevTools
+│   ├── 🟢 37.1 Angular DevTools
 │   │   ├── Component inspection
 │   │   ├── Dependency inspection
 │   │   ├── Component tree
 │   │   ├── Profiler
 │   │   └── Change detection analysis
-│   ├── 🔹 37.2 Browser DevTools
+│   ├── 🟢 37.2 Browser DevTools
 │   │   ├── Elements
 │   │   ├── Console
 │   │   ├── Network
@@ -1006,7 +998,7 @@ ANGULAR
 │   │   ├── Memory
 │   │   ├── Storage
 │   │   └── Security
-│   └── 🔹 37.3 Advanced Debugging
+│   └── 🟢 37.3 Advanced Debugging
 │   │   ├── Performance profiling
 │   │   ├── Memory leak detection
 │   │   ├── Subscription leak detection
@@ -1035,20 +1027,20 @@ ANGULAR
 │   └── Rollback strategy
 │
 ├── 🟦 GROUP 39 — REAL-WORLD PROJECTS
-│   ├── 🔹 39.1 Beginner Projects
+│   ├── 🟢 39.1 Beginner Projects
 │   │   ├── Todo application
 │   │   ├── Calculator
 │   │   ├── Weather dashboard
 │   │   ├── Employee CRUD
 │   │   └── Product catalog
-│   ├── 🔹 39.2 Intermediate Projects
+│   ├── 🟢 39.2 Intermediate Projects
 │   │   ├── Authentication system
 │   │   ├── Admin dashboard
 │   │   ├── Blogging platform
 │   │   ├── Inventory management
 │   │   ├── Expense tracker
 │   │   └── LMS
-│   ├── 🔹 39.3 Advanced Projects
+│   ├── 🟢 39.3 Advanced Projects
 │   │   ├── E-commerce platform
 │   │   ├── Chat application
 │   │   ├── CRM
@@ -1056,7 +1048,7 @@ ANGULAR
 │   │   ├── Hospital management
 │   │   ├── Multi-tenant SaaS dashboard
 │   │   └── Real-time analytics dashboard
-│   └── 🔹 39.4 Project Requirements
+│   └── 🟢 39.4 Project Requirements
 │   │   ├── Authentication
 │   │   ├── Authorization
 │   │   ├── CRUD operations
@@ -1075,7 +1067,7 @@ ANGULAR
 │   │   └── Documentation
 │
 ├── 🟦 GROUP 40 — INTERVIEW PREPARATION
-│   ├── 🔹 40.1 Angular Fundamentals
+│   ├── 🟢 40.1 Angular Fundamentals
 │   │   ├── Beginner questions
 │   │   ├── Intermediate questions
 │   │   ├── Advanced questions
@@ -1084,7 +1076,7 @@ ANGULAR
 │   │   ├── Lifecycle questions
 │   │   ├── Directive questions
 │   │   └── Pipe questions
-│   ├── 🔹 40.2 Advanced Interview Topics
+│   ├── 🟢 40.2 Advanced Interview Topics
 │   │   ├── RxJS questions
 │   │   ├── Signals questions
 │   │   ├── Dependency Injection questions
@@ -1096,7 +1088,7 @@ ANGULAR
 │   │   ├── Performance questions
 │   │   ├── Security questions
 │   │   └── Testing questions
-│   ├── 🔹 40.3 Scenario-Based Questions
+│   ├── 🟢 40.3 Scenario-Based Questions
 │   │   ├── Debugging scenarios
 │   │   ├── Performance scenarios
 │   │   ├── Authentication scenarios
@@ -1105,7 +1097,7 @@ ANGULAR
 │   │   ├── Memory leak scenarios
 │   │   ├── Architecture scenarios
 │   │   └── Migration scenarios
-│   └── 🔹 40.4 Coding and Architecture
+│   └── 🟢 40.4 Coding and Architecture
 │   │   ├── Coding questions
 │   │   ├── RxJS coding problems
 │   │   ├── TypeScript coding problems
@@ -1139,7 +1131,7 @@ ANGULAR
 │   └── Documentation
 │
 ├── 🟦 GROUP 42 — CAPSTONE PROJECT
-│   ├── 🔹 42.1 Project Planning
+│   ├── 🟢 42.1 Project Planning
 │   │   ├── Requirements gathering
 │   │   ├── Functional requirements
 │   │   ├── Non-functional requirements
@@ -1147,7 +1139,7 @@ ANGULAR
 │   │   ├── Wireframes
 │   │   ├── Architecture design
 │   │   └── Technology selection
-│   ├── 🔹 42.2 Application Development
+│   ├── 🟢 42.2 Application Development
 │   │   ├── Project setup
 │   │   ├── Feature architecture
 │   │   ├── Authentication
@@ -1161,7 +1153,7 @@ ANGULAR
 │   │   ├── Lazy loading
 │   │   ├── Responsive UI
 │   │   └── Accessibility
-│   ├── 🔹 42.3 Quality
+│   ├── 🟢 42.3 Quality
 │   │   ├── Unit testing
 │   │   ├── Component testing
 │   │   ├── Service testing
@@ -1171,7 +1163,7 @@ ANGULAR
 │   │   ├── Logging
 │   │   ├── Performance optimization
 │   │   └── Security review
-│   └── 🔹 42.4 Deployment
+│   └── 🟢 42.4 Deployment
 │   │   ├── Production build
 │   │   ├── Docker
 │   │   ├── Web server
@@ -1182,27 +1174,27 @@ ANGULAR
 │   │   └── Documentation
 │
 ├── 🟪 APPENDIX
-│   ├── 🔹 A. Angular Glossary
+│   ├── 🟢 A. Angular Glossary
 │       ├── Angular terminology
 │       ├── Architecture terminology
 │       ├── Rendering terminology
 │       ├── RxJS terminology
 │       └── Signals terminology
-│   ├── 🔹 B. CLI Cheat Sheet
+│   ├── 🟢 B. CLI Cheat Sheet
 │       ├── Project commands
 │       ├── Generate commands
 │       ├── Build commands
 │       ├── Test commands
 │       ├── Update commands
 │       └── Deployment commands
-│   ├── 🔹 C. TypeScript Cheat Sheet
+│   ├── 🟢 C. TypeScript Cheat Sheet
 │       ├── Types
 │       ├── Interfaces
 │       ├── Classes
 │       ├── Generics
 │       ├── Utility types
 │       └── Type guards
-│   ├── 🔹 D. RxJS Cheat Sheet
+│   ├── 🟢 D. RxJS Cheat Sheet
 │       ├── Observable
 │       ├── Subjects
 │       ├── Transformation operators
@@ -1210,7 +1202,7 @@ ANGULAR
 │       ├── Combination operators
 │       ├── Error handling operators
 │       └── Subscription management
-│   ├── 🔹 E. Signals Cheat Sheet
+│   ├── 🟢 E. Signals Cheat Sheet
 │       ├── `signal`
 │       ├── `computed`
 │       ├── `effect`
@@ -1219,7 +1211,7 @@ ANGULAR
 │       ├── `linkedSignal`
 │       ├── `toSignal`
 │       └── `toObservable`
-│   ├── 🔹 F. Angular Material Cheat Sheet
+│   ├── 🟢 F. Angular Material Cheat Sheet
 │       ├── Components
 │       ├── Themes
 │       ├── Forms
@@ -1227,14 +1219,14 @@ ANGULAR
 │       ├── Dialogs
 │       ├── Tables
 │       └── Navigation
-│   ├── 🔹 G. Lifecycle Cheat Sheet
+│   ├── 🟢 G. Lifecycle Cheat Sheet
 │       ├── Constructor
 │       ├── Initialization
 │       ├── Change detection
 │       ├── Content lifecycle
 │       ├── View lifecycle
 │       └── Destruction
-│   ├── 🔹 H. Routing Cheat Sheet
+│   ├── 🟢 H. Routing Cheat Sheet
 │       ├── Routes
 │       ├── Navigation
 │       ├── Parameters
@@ -1242,14 +1234,14 @@ ANGULAR
 │       ├── Guards
 │       ├── Resolvers
 │       └── Lazy loading
-│   ├── 🔹 I. Forms Cheat Sheet
+│   ├── 🟢 I. Forms Cheat Sheet
 │       ├── Template-driven forms
 │       ├── Reactive forms
 │       ├── Validators
 │       ├── FormArray
 │       ├── Custom validators
 │       └── Async validators
-│   ├── 🔹 J. HTTP Cheat Sheet
+│   ├── 🟢 J. HTTP Cheat Sheet
 │       ├── GET
 │       ├── POST
 │       ├── PUT
@@ -1260,7 +1252,7 @@ ANGULAR
 │       ├── Interceptors
 │       ├── Errors
 │       └── File upload/download
-│   ├── 🔹 K. Performance Checklist
+│   ├── 🟢 K. Performance Checklist
 │       ├── [ ] Lazy loading
 │       ├── [ ] Code splitting
 │       ├── [ ] `@defer`
@@ -1272,7 +1264,7 @@ ANGULAR
 │       ├── [ ] Caching
 │       ├── [ ] Memory leak checks
 │       └── [ ] Core Web Vitals
-│   ├── 🔹 L. Security Checklist
+│   ├── 🟢 L. Security Checklist
 │       ├── [ ] HTTPS
 │       ├── [ ] XSS protection
 │       ├── [ ] CSP
@@ -1284,7 +1276,7 @@ ANGULAR
 │       ├── [ ] Output encoding
 │       ├── [ ] Dependency auditing
 │       └── [ ] Security headers
-│   └── 🔹 M. Deployment Checklist
+│   └── 🟢 M. Deployment Checklist
 │       ├── [ ] Production build
 │       ├── [ ] Environment configuration
 │       ├── [ ] SPA fallback
